@@ -1,0 +1,3 @@
+Temp/ScriptUpdater/1531983142/29899637_Car.cs => Assets/Scripts/Vehicles/Car.cs
+Temp/ScriptUpdater/1531983142/948561870_Gun.cs => Assets/Scripts/Items/Gun.cs
+Temp/ScriptUpdater/1531983142/1197576514_Character.cs => Assets/Scripts/Player/Character.cs
